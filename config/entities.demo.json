@@ -1,0 +1,19 @@
+{
+  "_comment": "Demo vocabulary. All names are fictional and exist only to exercise entity-conflict detection.",
+  "entities": [
+    "Northlight Medical",
+    "Vela Aesthetics",
+    "Corvus Devices",
+    "Halden Bio",
+    "Ostara Surgical",
+    "Meridian Health",
+    "Kestrel Labs",
+    "Ardent Pharma",
+    "NMPA",
+    "FDA",
+    "EMA",
+    "PMDA",
+    "MFDS",
+    "CMDE"
+  ]
+}
